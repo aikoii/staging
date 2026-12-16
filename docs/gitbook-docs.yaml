@@ -1,0 +1,42 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Documentation
+  structure:
+    - type: section
+      key: section-1
+      title: Documentation
+      path: documentation
+      default: true
+      children:
+        - type: space
+          key: space-documentation
+          title: Documentation
+          path: documentation
+          default: true
+          content:
+            directory: ./
+    - type: section
+      key: section-2
+      title: Changelog
+      path: changelog
+      children:
+        - type: space
+          key: space-1
+          title: Changelog
+          path: changelog
+          default: true
+          content:
+            directory: /changelog
+    - type: section
+      key: section-3
+      title: API Reference
+      path: api-reference
+      icon: robot
+      children:
+        - type: space
+          key: space-2
+          title: API Reference
+          path: api-reference
+          default: true
+          content:
+            directory: ./api-reference
