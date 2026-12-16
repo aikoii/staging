@@ -26,7 +26,7 @@ site:
           path: changelog
           default: true
           content:
-            directory: /changelog
+            directory: null
     - type: section
       key: section-3
       title: API Reference
